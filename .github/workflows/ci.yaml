@@ -1,3 +1,5 @@
+#a
+#a
 name: CI
 
 on:
@@ -151,7 +153,7 @@ jobs:
       # the device web UI or the ESPHome dashboard, no Pages/manifest churn.
       # Same naming scheme as release.yaml so artifacts match release names.
       - name: Collect OTA image
-        if: github.event_name == 'pull_request'
+        # if: github.event_name == 'pull_request'
         run: |
           CONFIG="${{ matrix.config }}"
           BASE="${CONFIG%-factory}"
@@ -163,9 +165,10 @@ jobs:
           esac
           mkdir -p dist
           cp "$BUILD_DIR/firmware.ota.bin" "dist/${OUT}.ota.bin"
+          cp "$BUILD_DIR/firmware.factory.bin" "dist/${OUT}.factory.bin"
 
       - name: Upload OTA image
-        if: github.event_name == 'pull_request'
+        #if : github.event_name == 'pull_request'
         uses: actions/upload-artifact@v7
         with:
           name: ota-${{ matrix.config }}
