@@ -111,6 +111,7 @@ jobs:
           - gbbdongle-8di8do-wifi-ha
           - gbbdongle-8di8do-eth-factory
           - gbbdongle-8di8do-eth-ha
+          - gbbdongle-waveshare-factory
     steps:
       - uses: actions/checkout@v7
 
