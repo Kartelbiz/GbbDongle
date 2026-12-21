@@ -25,3 +25,4 @@ gbb_dongle:
 # BLE WiFi provisioning — affordable here thanks to PSRAM.
 improv_ble:
   authorizer: none
+#v2
