@@ -1,0 +1,10 @@
+substitutions:
+  device_name: gbbdongle-waveshare
+  admin_password: admin
+  update_manifest_url: https://hajdamowicz.info
+
+packages:
+  base: !include common/base.yaml
+  wifi: !include common/wifi.yaml
+  board: !include boards/waveshare-esp-s3-rs485-can.yaml
+  ha: !include common/ha.yaml
