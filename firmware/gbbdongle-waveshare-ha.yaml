@@ -1,6 +1,5 @@
 substitutions:
   device_name: gbbdongle-waveshare
-  admin_password: admin
   update_manifest_url: https://hajdamowicz.info
 
 packages:
